@@ -1,0 +1,35 @@
+# Nix artifacts
+result
+.nix-defexpr
+.nix-gc
+*.nix
+!flake.nix
+
+# C++ build artifacts
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+build/
+CMakeLists.txt.user
+Makefile.user
+
+# IDE/Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
